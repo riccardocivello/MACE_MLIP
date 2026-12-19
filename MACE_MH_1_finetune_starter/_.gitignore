@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+data/
+results/
+logs/
+checkpoints/
+*.model
+*.xyz
+*.json
+.ipynb_checkpoints/

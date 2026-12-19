@@ -1,0 +1,6 @@
+# Unpinned on purpose: this is a starter. For reproducible runs, record the
+# versions you actually used, e.g.  pip freeze | grep -iE "mace|ase|torch|numpy|scipy"
+mace-torch
+ase
+numpy
+scipy
